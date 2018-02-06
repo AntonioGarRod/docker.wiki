@@ -1,0 +1,3 @@
+Welcome to the drupal docker wiki!
+
+Before of start I recommend read the docker hub documentation, I will take a lot of ideas from here: https://hub.docker.com/_/drupal/
