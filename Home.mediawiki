@@ -3,5 +3,5 @@ Welcome to the drupal docker wiki!
 Before of start I recommend read the docker hub documentation, I will take a lot of ideas from here: https://hub.docker.com/_/drupal/
 
 To run the docker drupal image and redirect the port 80 from host to port 80 from docker use:
-docker run --name some-drupal -p 80:80 -d drupal
+* docker run --name some-drupal -p 80:80 -d drupal
 
